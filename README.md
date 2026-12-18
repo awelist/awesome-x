@@ -60,6 +60,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Third-Party Tools
 
+- [EverPosted](https://everposted.com/guides/x) - Review posts and replies in your own X archive with a text editor or get counts by topic with a free browser scan.
 - [Twarc](https://github.com/DocNow/twarc) — Command-line tool and Python library for collecting Twitter data.
 - [Twitter Archive Parser](https://github.com/DocNow/twitter-archive-parser) — Extract and analyze data from Twitter archive files.
 
