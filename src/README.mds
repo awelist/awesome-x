@@ -1,41 +1,73 @@
-doc "Awesome Name" {
+doc "Awesome X" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1021700621.svg)](https://doi.org/10.5281/zenodo.19682100) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality tools, libraries, resources, and guides for working with X (formerly Twitter).
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | This list is intended for developers, marketers, researchers, and content creators who want to build apps, analyze data, or enhance their experience with X.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Official Resources" {
+    | - [X Developer Platform](https://developer.x.com/) — Official developer portal for building on X.
+    | - [X API Documentation](https://developer.x.com/en/docs) — REST, Streaming, and Ads API documentation.
+    | - [X Help Center](https://help.x.com/) — Official support for users and developers.
+    | - [X Terms of Service](https://x.com/tos) — Platform terms and policies.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "APIs & SDKs" {
+    | - [X v2 API](https://developer.x.com/en/docs/twitter-api) — Latest version of the Twitter/X API.
+    | - [X Ads API](https://developer.x.com/en/docs/twitter-ads-api) — Manage ad campaigns on X.
+    | - [tweepy](https://www.tweepy.org/) — Popular Python library for accessing the Twitter API.
+    | - [Twitter4J](https://twitter4j.org/en/index.html) — Java library for the Twitter API.
+  }
+
+  section "Development Tools" {
+    | - [Postman Twitter API Collection](https://github.com/twitterdev/twitter-api-postman-collections) — Test and explore X APIs using Postman.
+    | - [Hydrator](https://github.com/DocNow/hydrator) — Tool for hydrating Tweet IDs into full Tweet objects using the Twitter API.
+    | - [Twitter Developer Labs](https://developer.x.com/en/docs/twitter-labs) — Experimental APIs and features.
+  }
+
+  section "Data & Analytics" {
+    | - [NodeXL](https://www.smrfoundation.org/nodexl/) — Social network analysis for Twitter and other platforms.
+  }
+
+  section "Marketing & Automation" {
+    | - [Hootsuite](https://hootsuite.com/) — Social media management platform supporting X.
+    | - [Buffer](https://buffer.com/) — Schedule and analyze social media posts.
+    | - [Sofia](https://www.sofia-post.com/en/social-media/x) — Draft short X posts from photos and schedule them for publication.
+    | - [TweetDeck](https://tweetdeck.twitter.com/) — Official multi-account Twitter management tool.
+  }
+
+  section "Third-Party Tools" {
+    | - [Twarc](https://github.com/DocNow/twarc) — Command-line tool and Python library for collecting Twitter data.
+    | - [Twitter Archive Parser](https://github.com/DocNow/twitter-archive-parser) — Extract and analyze data from Twitter archive files.
+  }
+
+  section "Communities & Forums" {
+    | - [Twitter Developer Community](https://twittercommunity.com/) — Official forums for developers.
+    | - [r/Twitter](https://www.reddit.com/r/twitter/) — Twitter discussion subreddit.
+    | - [Twitter/X Discord Communities](https://discord.com/invite/twitter) — Developer and social groups.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Social Media](https://github.com/brandonhimpfen/awesome-social-media)**
+    | - **[Awesome Digital Marketing](https://github.com/brandonhimpfen/awesome-digital-marketing)**
+    | - **[Awesome OSINT](https://github.com/brandonhimpfen/awesome-osint)**
+    | - **[Awesome Internet Freedom](https://github.com/brandonhimpfen/awesome-internet-freedom)**
   }
 
   section "Contribute" {
@@ -45,17 +77,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
