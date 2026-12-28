@@ -56,6 +56,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 - [Hootsuite](https://hootsuite.com/) — Social media management platform supporting X.
 - [Buffer](https://buffer.com/) — Schedule and analyze social media posts.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) — Draft, review, and schedule posts for connected X accounts from an AI app.
 - [Sofia](https://www.sofia-post.com/en/social-media/x) — Draft short X posts from photos and schedule them for publication.
 - [TweetDeck](https://tweetdeck.twitter.com/) — Official multi-account Twitter management tool.
 
