@@ -48,6 +48,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 ## Data & Analytics
 
 - [NodeXL](https://www.smrfoundation.org/nodexl/) — Social network analysis for Twitter and other platforms.
+- [XPilot](https://xpilot.one/en/) – X research and analytics hub with seven post and creator ranking boards, views-per-hour and small-account breakout metrics, cross-board comparisons, CSV export, creator lookup, search query builder, and browser-based publishing utilities.
 
 ## Marketing & Automation
 
